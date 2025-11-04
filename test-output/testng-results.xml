@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T12:50:54 IST" name="Default suite" finished-at="2025-11-03T12:50:58 IST" duration-ms="4282">
+    <groups>
+    </groups>
+    <test started-at="2025-11-03T12:50:54 IST" name="Default test" finished-at="2025-11-03T12:50:58 IST" duration-ms="4282">
+      <class name="org.ictkerala.test.testcases.LoginTest">
+        <test-method is-config="true" signature="testconfig()[pri:0, instance:org.ictkerala.test.testcases.LoginTest@6989da5e]" started-at="2025-11-03T12:50:54 IST" name="testconfig" finished-at="2025-11-03T12:50:57 IST" duration-ms="3257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testconfig -->
+        <test-method is-config="true" signature="objinit()[pri:0, instance:org.ictkerala.test.testcases.LoginTest@6989da5e]" started-at="2025-11-03T12:50:57 IST" name="objinit" finished-at="2025-11-03T12:50:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objinit -->
+        <test-method signature="tc001()[pri:0, instance:org.ictkerala.test.testcases.LoginTest@6989da5e]" started-at="2025-11-03T12:50:57 IST" name="tc001" finished-at="2025-11-03T12:50:58 IST" duration-ms="970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc001 -->
+      </class> <!-- org.ictkerala.test.testcases.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

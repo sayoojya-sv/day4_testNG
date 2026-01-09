@@ -18,6 +18,7 @@ public class LoginPage {
 		name.clear();
 		name.sendKeys(uname);
 	}
+	
 	public void setPassword(String passw) {
 		WebElement pass=driver.findElement(By.id("password"));
 		pass.clear();
